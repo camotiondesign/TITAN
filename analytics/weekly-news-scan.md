@@ -1,8 +1,8 @@
 # Weekly Pharmacy News Scan
 
-**Scan date:** 2026-11-23 19:03 UTC
+**Scan date:** 2026-11-30 20:01 UTC
 **Period:** Last 7 days
-**Total articles found:** 29
+**Total articles found:** 28
 
 ---
 
@@ -64,17 +64,19 @@
 
 ---
 
-### 5. How we developed the BOPA digital SACT verification passport
+### 5. MHRA clears cholesterol combination therapy
 
-- **Source:** Pharmaceutical Journal
-- **Date:** Recent
-- **URL:** https://pharmaceutical-journal.com/article/opinion/how-we-developed-the-bopa-digital-sact-verification-passport
-- **Score:** 2 (LOW)
-- **Topics:** Technology / digital / AI (2pt)
+- **Source:** PharmaTimes
+- **Date:** 2026-11-30
+- **URL:** https://pharmatimes.com/news/mhra-clears-cholesterol-combination-therapy/
+- **Score:** 3 (LOW)
+- **Topics:** Safety / near miss / patient safety (3pt)
 
-**Why it's relevant:** Titan is already doing this. Use the article to validate the digital-first approach and share a real example from a Titan pharmacy.
+> Single tablet option for difficult-to-control cholesterol
 
-**Suggested format:** Single image with bold stat or meme format
+**Why it's relevant:** Connect this to Titan's clinical checks and safety features. Frame it as: 'Manual processes cause errors. Digital-first pharmacies catch them before they reach the patient.'
+
+**Suggested format:** Quote card overlay or short-form video (pharmacist perspective)
 
 ---
 
@@ -120,8 +122,8 @@ If not, that's your starting point.
 | 3 | LOW | Pharmaceutical Journal | [Use of Pharmacy First has increased by nearly 60% since the service began](https://pharmaceutical-journal.com/article/news/use-of-pharmacy-first-has-increased-by-nearly-60-since-the-service-began) |
 | 3 | LOW | Pharmaceutical Journal | [Neighbourhood health centres: where does community pharmacy fit in?](https://pharmaceutical-journal.com/article/feature/neighbourhood-health-centres-where-does-community-pharmacy-fit-in) |
 | 3 | LOW | Pharmaceutical Journal | [An emergency department workforce can be built on reallocated pharmacy staff](https://pharmaceutical-journal.com/article/opinion/an-emergency-department-workforce-can-be-built-on-reallocated-pharmacy-staff) |
+| 3 | LOW | PharmaTimes | [MHRA clears cholesterol combination therapy](https://pharmatimes.com/news/mhra-clears-cholesterol-combination-therapy/) |
 | 2 | LOW | Pharmaceutical Journal | [How we developed the BOPA digital SACT verification passport](https://pharmaceutical-journal.com/article/opinion/how-we-developed-the-bopa-digital-sact-verification-passport) |
-| 2 | LOW | PharmaTimes | [Bedside manners](https://pharmatimes.com/thought_leadership/bedside-manners/) |
 | 1 | LOW | Pharmaceutical Journal | [Fewer than 2% of pharmacies delivered NHS stop smoking consultations in first ha...](https://pharmaceutical-journal.com/article/news/fewer-than-2-of-pharmacies-delivered-nhs-stop-smoking-consultations-in-first-half-of-2026-cca-says) |
 | 1 | LOW | Pharmaceutical Journal | [Pharmacists told to contact patients following clopidogrel recall](https://pharmaceutical-journal.com/article/news/pharmacists-told-to-contact-patients-following-clopidogrel-recall) |
 | 1 | LOW | Pharmaceutical Journal | [Research to be part of every pharmacy professional’s career under UK strategy](https://pharmaceutical-journal.com/article/news/research-to-be-part-of-every-pharmacy-professionals-career-under-uk-strategy) |
@@ -131,20 +133,19 @@ If not, that's your starting point.
 | 1 | LOW | Pharmaceutical Journal | [Pharmacy Inside Jobs: ophthalmology](https://pharmaceutical-journal.com/article/feature/pharmacy-inside-jobs-ophthalmology) |
 | 1 | LOW | Pharmaceutical Journal | [Pharmacy technicians should not just support research — they should lead and sha...](https://pharmaceutical-journal.com/article/opinion/pharmacy-technicians-should-not-just-support-research-they-should-lead-and-shape-it) |
 | 1 | LOW | Pharmaceutical Journal | [PJ view: ADHD care is coming to primary care and pharmacists must be written int...](https://pharmaceutical-journal.com/article/opinion/pj-view-adhd-care-is-coming-to-primary-care-and-pharmacists-must-be-written-into-the-plan) |
+| 1 | LOW | PharmaTimes | [NICE backs first oral HAE attack treatment](https://pharmatimes.com/news/nice-backs-first-oral-hae-attack-treatment/) |
 | 0 | LOW | Pharmaceutical Journal | [Personalised cancer vaccine with immunotherapy cuts risk of melanoma returning b...](https://pharmaceutical-journal.com/article/news/personalised-cancer-vaccine-with-immunotherapy-cuts-risk-of-melanoma-returning-by-42-study-finds) |
 | 0 | LOW | Pharmaceutical Journal | [ADHD medication not associated with raised self-harm risk, study concludes](https://pharmaceutical-journal.com/article/news/adhd-medication-not-associated-with-raised-self-harm-risk-study-concludes) |
 | 0 | LOW | Pharmaceutical Journal | [A forgotten supplement: why fewer women are taking folic acid before pregnancy](https://pharmaceutical-journal.com/article/feature/a-forgotten-supplement-why-fewer-women-are-taking-folic-acid-before-pregnancy) |
 | 0 | LOW | Pharmaceutical Journal | [Tip of the iceberg? The industry payments to medicines experts](https://pharmaceutical-journal.com/article/feature/tip-of-the-iceberg-the-industry-payments-to-medicines-experts) |
 | 0 | LOW | Pharmaceutical Journal | [New medicines need workable pathways towards delivery, not just formulary approv...](https://pharmaceutical-journal.com/article/opinion/new-medicines-need-workable-pathways-towards-delivery-not-just-formulary-approval) |
 | 0 | LOW | Pharmaceutical Journal | [Is our medicines supply chain stretched to breaking point?](https://pharmaceutical-journal.com/article/opinion/is-our-medicines-supply-chain-stretched-to-breaking-point) |
-| 0 | LOW | PharmaTimes | [Updated data bolster pancreatic cancer programme](https://pharmatimes.com/uncategorized/updated-data-bolster-pancreatic-cancer-programme/) |
-| 0 | LOW | PharmaTimes | [SRD Search launches on VIDAL with first pharmaceutical company – Pfizer](https://pharmatimes.com/uncategorized/srd-search-launches-on-vidal-with-first-pharmaceutical-company-pfizer/) |
-| 0 | LOW | PharmaTimes | [ViiV wins CHMP backing for paediatric HIV drugs](https://pharmatimes.com/news/viiv-wins-chmp-backing-for-paediatric-hiv-drugs/) |
-| 0 | LOW | PharmaTimes | [Still Time to Secure Your Pass for MAD World Summit 2026](https://pharmatimes.com/news/still-time-to-secure-your-pass-for-mad-world-summit-2026/) |
-| 0 | LOW | PharmaTimes | [Lexeo reports positive phase 1/2 data for LX2020](https://pharmatimes.com/news/lexeo-reports-positive-phase-1-2-data-for-lx2020/) |
-| 0 | LOW | PharmaTimes | [Enterprise secures EMA orphan status for CF therapy](https://pharmatimes.com/news/enterprise-secures-ema-orphan-status-for-cf-therapy/) |
-| 0 | LOW | PharmaTimes | [Tryngolza approved in EU for severe hypertriglyceridaemia](https://pharmatimes.com/news/tryngolza-approved-in-eu-for-severe-hypertriglyceridaemia/) |
-| 0 | LOW | PharmaTimes | [Sepalna approved in Europe for ovarian cancer](https://pharmatimes.com/news/sepalna-approved-in-europe-for-ovarian-cancer/) |
+| 0 | LOW | PharmaTimes | [Priority review for lung cancer combination](https://pharmatimes.com/news/priority-review-for-lung-cancer-combination/) |
+| 0 | LOW | PharmaTimes | [GSK reports positive phase 3 EGPA trial results](https://pharmatimes.com/news/gsk-reports-positive-phase-3-egpa-trial-results/) |
+| 0 | LOW | PharmaTimes | [Simcere and Almirall report phase 2 study success](https://pharmatimes.com/news/simcere-and-almirall-report-phase-2-study-success/) |
+| 0 | LOW | PharmaTimes | [First patient dosed in Tiprelestat PAH study](https://pharmatimes.com/news/first-patient-dosed-in-tiprelestat-pah-study/) |
+| 0 | LOW | PharmaTimes | [First patient enters NUZ-001 extension study](https://pharmatimes.com/news/first-patient-enters-nuz-001-extension-study/) |
+| 0 | LOW | PharmaTimes | [Accelerating patient care](https://pharmatimes.com/thought_leadership/accelerating-patient-care/) |
 
 ---
 
