@@ -1,6 +1,6 @@
 # Weekly Pharmacy News Scan
 
-**Scan date:** 2026-11-30 20:01 UTC
+**Scan date:** 2026-12-07 20:36 UTC
 **Period:** Last 7 days
 **Total articles found:** 28
 
@@ -8,11 +8,11 @@
 
 ## Top 5 Reactive Post Opportunities
 
-### 1. Senior pharmacists should be involved in planning for hospital corridor care, College tells government
+### 1. PDA gains full say on NHS pay and conditions negotiations after joining Staff Side Council
 
 - **Source:** Pharmaceutical Journal
 - **Date:** Recent
-- **URL:** https://pharmaceutical-journal.com/article/news/senior-pharmacists-should-be-involved-in-planning-for-hospital-corridor-care-college-tells-government
+- **URL:** https://pharmaceutical-journal.com/article/news/pda-gains-full-say-on-nhs-pay-and-conditions-negotiations-after-joining-staff-side-council
 - **Score:** 4 (MEDIUM)
 - **Topics:** Policy / contract dispute (3pt), General pharmacy news (1pt)
 
@@ -22,11 +22,41 @@
 
 ---
 
-### 2. Use of Pharmacy First has increased by nearly 60% since the service began
+### 2. Pharmacy regulator among health bodies committing to joint guidance on AI regulations
 
 - **Source:** Pharmaceutical Journal
 - **Date:** Recent
-- **URL:** https://pharmaceutical-journal.com/article/news/use-of-pharmacy-first-has-increased-by-nearly-60-since-the-service-began
+- **URL:** https://pharmaceutical-journal.com/article/news/pharmacy-regulator-among-health-bodies-committing-to-joint-guidance-on-ai-regulations
+- **Score:** 4 (MEDIUM)
+- **Topics:** Technology / digital / AI (2pt), General pharmacy news (2pt)
+
+**Why it's relevant:** Titan is already doing this. Use the article to validate the digital-first approach and share a real example from a Titan pharmacy.
+
+**Suggested format:** Single image with bold stat or meme format
+
+---
+
+### 3. £39m funding boost for NHS clinical trials
+
+- **Source:** PharmaTimes
+- **Date:** 2026-12-03
+- **URL:** https://pharmatimes.com/news/39m-funding-boost-for-nhs-clinical-trials/
+- **Score:** 4 (MEDIUM)
+- **Topics:** Funding / clawback / reimbursement (3pt), General pharmacy news (1pt)
+
+> Investment targets research capacity across England
+
+**Why it's relevant:** Tie to Titan's ability to track every item, flag discrepancies, and protect pharmacies from clawback. 'You can't fight what you can't see -- Titan makes it visible.'
+
+**Suggested format:** Carousel with numbers or stance post
+
+---
+
+### 4. Liberal Democrats pledge to “supercharge” Pharmacy First in England
+
+- **Source:** Pharmaceutical Journal
+- **Date:** Recent
+- **URL:** https://pharmaceutical-journal.com/article/news/liberal-democrats-pledge-to-supercharge-pharmacy-first-in-england
 - **Score:** 3 (LOW)
 - **Topics:** New services / Pharmacy First / clinical (2pt), General pharmacy news (1pt)
 
@@ -36,60 +66,30 @@
 
 ---
 
-### 3. Neighbourhood health centres: where does community pharmacy fit in?
+### 5. PJ view: Pharmacists must not be trapped by the promise of AI efficiencies
 
 - **Source:** Pharmaceutical Journal
 - **Date:** Recent
-- **URL:** https://pharmaceutical-journal.com/article/feature/neighbourhood-health-centres-where-does-community-pharmacy-fit-in
+- **URL:** https://pharmaceutical-journal.com/article/opinion/pj-view-pharmacists-must-not-be-trapped-by-the-promise-of-ai-efficiencies
 - **Score:** 3 (LOW)
-- **Topics:** General pharmacy news (3pt)
+- **Topics:** Technology / digital / AI (2pt), General pharmacy news (1pt)
 
-**Why it's relevant:** Look for a human angle -- what does this mean for the pharmacist behind the counter? Titan's voice is empathetic and practical.
+**Why it's relevant:** Titan is already doing this. Use the article to validate the digital-first approach and share a real example from a Titan pharmacy.
 
-**Suggested format:** Single image or meme if there is an angle
-
----
-
-### 4. An emergency department workforce can be built on reallocated pharmacy staff
-
-- **Source:** Pharmaceutical Journal
-- **Date:** Recent
-- **URL:** https://pharmaceutical-journal.com/article/opinion/an-emergency-department-workforce-can-be-built-on-reallocated-pharmacy-staff
-- **Score:** 3 (LOW)
-- **Topics:** Workforce / staffing / locum (2pt), General pharmacy news (1pt)
-
-**Why it's relevant:** Frame around efficiency: Titan reduces the team hours needed for dispensing, making understaffed pharmacies viable. 'When you can't hire more people, make the people you have more effective.'
-
-**Suggested format:** Quote card or video (real pharmacist reaction)
-
----
-
-### 5. MHRA clears cholesterol combination therapy
-
-- **Source:** PharmaTimes
-- **Date:** 2026-11-30
-- **URL:** https://pharmatimes.com/news/mhra-clears-cholesterol-combination-therapy/
-- **Score:** 3 (LOW)
-- **Topics:** Safety / near miss / patient safety (3pt)
-
-> Single tablet option for difficult-to-control cholesterol
-
-**Why it's relevant:** Connect this to Titan's clinical checks and safety features. Frame it as: 'Manual processes cause errors. Digital-first pharmacies catch them before they reach the patient.'
-
-**Suggested format:** Quote card overlay or short-form video (pharmacist perspective)
+**Suggested format:** Single image with bold stat or meme format
 
 ---
 
 ## This Week's Hot Take
 
-Based on the highest-scoring article: **Senior pharmacists should be involved in planning for hospital corridor care, College tells government** (Pharmaceutical Journal)
+Based on the highest-scoring article: **PDA gains full say on NHS pay and conditions negotiations after joining Staff Side Council** (Pharmaceutical Journal)
 
 ### Draft reactive post caption
 
 ```
 Breaking this down because pharmacy owners need to hear it.
 
-"Senior pharmacists should be involved in planning for hospital corridor care, College tells government"
+"PDA gains full say on NHS pay and conditions negotiations after joining Staff Side Council"
 
 Here's what nobody's saying about this:
 
@@ -118,34 +118,34 @@ If not, that's your starting point.
 
 | Score | Tier | Source | Title |
 |-------|------|--------|-------|
-| 4 | MEDIUM | Pharmaceutical Journal | [Senior pharmacists should be involved in planning for hospital corridor care, Co...](https://pharmaceutical-journal.com/article/news/senior-pharmacists-should-be-involved-in-planning-for-hospital-corridor-care-college-tells-government) |
-| 3 | LOW | Pharmaceutical Journal | [Use of Pharmacy First has increased by nearly 60% since the service began](https://pharmaceutical-journal.com/article/news/use-of-pharmacy-first-has-increased-by-nearly-60-since-the-service-began) |
-| 3 | LOW | Pharmaceutical Journal | [Neighbourhood health centres: where does community pharmacy fit in?](https://pharmaceutical-journal.com/article/feature/neighbourhood-health-centres-where-does-community-pharmacy-fit-in) |
-| 3 | LOW | Pharmaceutical Journal | [An emergency department workforce can be built on reallocated pharmacy staff](https://pharmaceutical-journal.com/article/opinion/an-emergency-department-workforce-can-be-built-on-reallocated-pharmacy-staff) |
-| 3 | LOW | PharmaTimes | [MHRA clears cholesterol combination therapy](https://pharmatimes.com/news/mhra-clears-cholesterol-combination-therapy/) |
-| 2 | LOW | Pharmaceutical Journal | [How we developed the BOPA digital SACT verification passport](https://pharmaceutical-journal.com/article/opinion/how-we-developed-the-bopa-digital-sact-verification-passport) |
-| 1 | LOW | Pharmaceutical Journal | [Fewer than 2% of pharmacies delivered NHS stop smoking consultations in first ha...](https://pharmaceutical-journal.com/article/news/fewer-than-2-of-pharmacies-delivered-nhs-stop-smoking-consultations-in-first-half-of-2026-cca-says) |
-| 1 | LOW | Pharmaceutical Journal | [Pharmacists told to contact patients following clopidogrel recall](https://pharmaceutical-journal.com/article/news/pharmacists-told-to-contact-patients-following-clopidogrel-recall) |
-| 1 | LOW | Pharmaceutical Journal | [Research to be part of every pharmacy professional’s career under UK strategy](https://pharmaceutical-journal.com/article/news/research-to-be-part-of-every-pharmacy-professionals-career-under-uk-strategy) |
-| 1 | LOW | Pharmaceutical Journal | [‘More than four walls’: the push to upgrade pharmacy consultation rooms](https://pharmaceutical-journal.com/article/feature/more-than-four-walls-the-push-to-upgrade-pharmacy-consultation-rooms) |
-| 1 | LOW | Pharmaceutical Journal | [How to solve the enduring pharmacy degree awarding gap](https://pharmaceutical-journal.com/article/feature/how-to-solve-the-enduring-pharmacy-degree-awarding-gap) |
-| 1 | LOW | Pharmaceutical Journal | [Tase Oputu on the Royal College of Pharmacy’s first six months](https://pharmaceutical-journal.com/article/feature/tase-oputu-on-the-royal-college-of-pharmacys-first-six-months) |
-| 1 | LOW | Pharmaceutical Journal | [Pharmacy Inside Jobs: ophthalmology](https://pharmaceutical-journal.com/article/feature/pharmacy-inside-jobs-ophthalmology) |
-| 1 | LOW | Pharmaceutical Journal | [Pharmacy technicians should not just support research — they should lead and sha...](https://pharmaceutical-journal.com/article/opinion/pharmacy-technicians-should-not-just-support-research-they-should-lead-and-shape-it) |
-| 1 | LOW | Pharmaceutical Journal | [PJ view: ADHD care is coming to primary care and pharmacists must be written int...](https://pharmaceutical-journal.com/article/opinion/pj-view-adhd-care-is-coming-to-primary-care-and-pharmacists-must-be-written-into-the-plan) |
-| 1 | LOW | PharmaTimes | [NICE backs first oral HAE attack treatment](https://pharmatimes.com/news/nice-backs-first-oral-hae-attack-treatment/) |
-| 0 | LOW | Pharmaceutical Journal | [Personalised cancer vaccine with immunotherapy cuts risk of melanoma returning b...](https://pharmaceutical-journal.com/article/news/personalised-cancer-vaccine-with-immunotherapy-cuts-risk-of-melanoma-returning-by-42-study-finds) |
-| 0 | LOW | Pharmaceutical Journal | [ADHD medication not associated with raised self-harm risk, study concludes](https://pharmaceutical-journal.com/article/news/adhd-medication-not-associated-with-raised-self-harm-risk-study-concludes) |
-| 0 | LOW | Pharmaceutical Journal | [A forgotten supplement: why fewer women are taking folic acid before pregnancy](https://pharmaceutical-journal.com/article/feature/a-forgotten-supplement-why-fewer-women-are-taking-folic-acid-before-pregnancy) |
-| 0 | LOW | Pharmaceutical Journal | [Tip of the iceberg? The industry payments to medicines experts](https://pharmaceutical-journal.com/article/feature/tip-of-the-iceberg-the-industry-payments-to-medicines-experts) |
-| 0 | LOW | Pharmaceutical Journal | [New medicines need workable pathways towards delivery, not just formulary approv...](https://pharmaceutical-journal.com/article/opinion/new-medicines-need-workable-pathways-towards-delivery-not-just-formulary-approval) |
-| 0 | LOW | Pharmaceutical Journal | [Is our medicines supply chain stretched to breaking point?](https://pharmaceutical-journal.com/article/opinion/is-our-medicines-supply-chain-stretched-to-breaking-point) |
-| 0 | LOW | PharmaTimes | [Priority review for lung cancer combination](https://pharmatimes.com/news/priority-review-for-lung-cancer-combination/) |
-| 0 | LOW | PharmaTimes | [GSK reports positive phase 3 EGPA trial results](https://pharmatimes.com/news/gsk-reports-positive-phase-3-egpa-trial-results/) |
-| 0 | LOW | PharmaTimes | [Simcere and Almirall report phase 2 study success](https://pharmatimes.com/news/simcere-and-almirall-report-phase-2-study-success/) |
-| 0 | LOW | PharmaTimes | [First patient dosed in Tiprelestat PAH study](https://pharmatimes.com/news/first-patient-dosed-in-tiprelestat-pah-study/) |
-| 0 | LOW | PharmaTimes | [First patient enters NUZ-001 extension study](https://pharmatimes.com/news/first-patient-enters-nuz-001-extension-study/) |
-| 0 | LOW | PharmaTimes | [Accelerating patient care](https://pharmatimes.com/thought_leadership/accelerating-patient-care/) |
+| 4 | MEDIUM | Pharmaceutical Journal | [PDA gains full say on NHS pay and conditions negotiations after joining Staff Si...](https://pharmaceutical-journal.com/article/news/pda-gains-full-say-on-nhs-pay-and-conditions-negotiations-after-joining-staff-side-council) |
+| 4 | MEDIUM | Pharmaceutical Journal | [Pharmacy regulator among health bodies committing to joint guidance on AI regula...](https://pharmaceutical-journal.com/article/news/pharmacy-regulator-among-health-bodies-committing-to-joint-guidance-on-ai-regulations) |
+| 4 | MEDIUM | PharmaTimes | [£39m funding boost for NHS clinical trials](https://pharmatimes.com/news/39m-funding-boost-for-nhs-clinical-trials/) |
+| 3 | LOW | Pharmaceutical Journal | [Liberal Democrats pledge to “supercharge” Pharmacy First in England](https://pharmaceutical-journal.com/article/news/liberal-democrats-pledge-to-supercharge-pharmacy-first-in-england) |
+| 3 | LOW | Pharmaceutical Journal | [PJ view: Pharmacists must not be trapped by the promise of AI efficiencies](https://pharmaceutical-journal.com/article/opinion/pj-view-pharmacists-must-not-be-trapped-by-the-promise-of-ai-efficiencies) |
+| 3 | LOW | PharmaTimes | [DSMB backs continuation of BV100-B phase 3 trial](https://pharmatimes.com/news/dsmb-backs-continuation-of-bv100-b-phase-3-trial/) |
+| 3 | LOW | PharmaTimes | [Pepaxti safety analysis supports clinical use](https://pharmatimes.com/news/pepaxti-safety-analysis-supports-clinical-use/) |
+| 1 | LOW | Pharmaceutical Journal | [‘We’re in our early days’: the Royal College of Pharmacy’s first national adviso...](https://pharmaceutical-journal.com/article/opinion/were-in-our-early-days-the-royal-college-of-pharmacys-first-national-advisory-council-chairs-on-their-priorities) |
+| 1 | LOW | Pharmaceutical Journal | [Can simulation help foundation trainee pharmacists prepare for prescribing?](https://pharmaceutical-journal.com/article/opinion/can-simulation-help-foundation-trainee-pharmacists-prepare-for-prescribing) |
+| 1 | LOW | Pharmaceutical Journal | [Pharmacy must protect its scientific identity](https://pharmaceutical-journal.com/article/opinion/pharmacy-must-protect-its-scientific-identity) |
+| 0 | LOW | Pharmaceutical Journal | [Scotland’s first drug-checking service to open as drug deaths rise by more than ...](https://pharmaceutical-journal.com/article/news/scotlands-first-drug-checking-service-to-open-as-drug-deaths-rise-by-more-than-10) |
+| 0 | LOW | Pharmaceutical Journal | [Children taking GLP-1s can be at risk of nutritional deficiencies, study finds](https://pharmaceutical-journal.com/article/news/children-taking-glp-1s-can-be-at-risk-of-nutritional-deficiencies-study-finds) |
+| 0 | LOW | Pharmaceutical Journal | [Community pharmacies invited to pilot sign language translation app](https://pharmaceutical-journal.com/article/news/community-pharmacies-invited-to-pilot-sign-language-translation-app) |
+| 0 | LOW | Pharmaceutical Journal | [Medicines management policy for high-risk drugs introduced by GP practice, follo...](https://pharmaceutical-journal.com/article/news/medicines-management-policy-for-high-risk-drugs-introduced-by-gp-practice-following-death-of-patient) |
+| 0 | LOW | Pharmaceutical Journal | [Can immunotherapy stop the clock on type 1 diabetes?](https://pharmaceutical-journal.com/article/feature/can-immunotherapy-stop-the-clock-on-type-1-diabetes) |
+| 0 | LOW | Pharmaceutical Journal | [Everything you need to know about the push for microbiome medicine development](https://pharmaceutical-journal.com/article/feature/everything-you-need-to-know-about-the-push-for-microbiome-medicine-development) |
+| 0 | LOW | Pharmaceutical Journal | [GLP-1s: what is behind the variation in efficacy?](https://pharmaceutical-journal.com/article/feature/glp-1s-what-is-behind-the-variation-in-efficacy) |
+| 0 | LOW | Pharmaceutical Journal | [Danger ahead: the growing threat of fungal disease and antifungal resistance](https://pharmaceutical-journal.com/article/feature/danger-ahead-the-growing-threat-of-fungal-disease-and-antifungal-resistance) |
+| 0 | LOW | Pharmaceutical Journal | [Lost in fine print: how patient information leaflets are failing patients](https://pharmaceutical-journal.com/article/feature/lost-in-fine-print-how-patient-information-leaflets-are-failing-patients) |
+| 0 | LOW | Pharmaceutical Journal | [Why do women in England’s poorest areas have lower rates of HRT prescribing?](https://pharmaceutical-journal.com/article/feature/why-do-women-in-englands-poorest-areas-have-lower-rates-of-hrt-prescribing) |
+| 0 | LOW | Pharmaceutical Journal | [Next frontier: crystallising the future of medicines](https://pharmaceutical-journal.com/article/feature/next-frontier-crystallising-the-future-of-medicines) |
+| 0 | LOW | Pharmaceutical Journal | [Push for progress: what the rare diseases framework extension means for patients...](https://pharmaceutical-journal.com/article/opinion/push-for-progress-what-the-rare-diseases-framework-extension-means-for-patients-and-the-future-of-uk-innovation) |
+| 0 | LOW | Pharmaceutical Journal | [How we led a quality driven diabetes switching programme for generic dapaglifloz...](https://pharmaceutical-journal.com/article/opinion/how-we-led-a-quality-driven-diabetes-switching-programme-for-generic-dapagliflozin) |
+| 0 | LOW | PharmaTimes | [Alethio advances novel ET antibody programme](https://pharmatimes.com/news/alethio-advances-novel-et-antibody-programme/) |
+| 0 | LOW | PharmaTimes | [Germany opens Pepaxti access for more patients](https://pharmatimes.com/news/germany-opens-pepaxti-access-for-more-patients/) |
+| 0 | LOW | PharmaTimes | [Neuraxpharm seeks simpler BRIUMVI dosing approach](https://pharmatimes.com/news/neuraxpharm-seeks-simpler-briumvi-dosing-approach/) |
+| 0 | LOW | PharmaTimes | [Bexicaserin succeeds in broad DEE trial](https://pharmatimes.com/news/bexicaserin-succeeds-in-broad-dee-trial/) |
+| 0 | LOW | PharmaTimes | [Shilpa eyes transatlantic growth with advisory board](https://pharmatimes.com/news/shilpa-eyes-transatlantic-growth-with-advisory-board/) |
 
 ---
 
