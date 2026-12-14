@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-13T20:29:40.826984+00:00",
+  "discovered_at": "2026-12-14T23:41:37.742252+00:00",
   "database_id": "157f423bea8b8149b546e7279b4ea0c0",
   "properties": {
     "Decision": "select",
@@ -11,6 +11,7 @@
     "UTM Link": "url",
     "Publish Status": "select",
     "Shares": "number",
+    "Job": "select",
     "Campaign": "select",
     "Result platform": "select",
     "Strategic Role": "select",
@@ -23,6 +24,7 @@
     "Link": "select",
     "Result impressions (7d)": "number",
     "Post URL": "rich_text",
+    "Needs Cam": "checkbox",
     "Views": "number",
     "Hook": "select",
     "Editorial Priority": "select",
@@ -31,6 +33,7 @@
     "Visual": "select",
     "Assigned": "people",
     "Content Type": "select",
+    "Skeleton": "checkbox",
     "Tags source": "select",
     "Saves": "number",
     "People": "select",
