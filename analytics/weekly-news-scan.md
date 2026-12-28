@@ -1,8 +1,8 @@
 # Weekly Pharmacy News Scan
 
-**Scan date:** 2026-12-21 16:42 UTC
+**Scan date:** 2026-12-28 17:33 UTC
 **Period:** Last 7 days
-**Total articles found:** 26
+**Total articles found:** 20
 
 ---
 
@@ -64,19 +64,17 @@
 
 ---
 
-### 5. MHRA grants PIM status to Felzartamab
+### 5. ‘We’re in our early days’: the Royal College of Pharmacy’s first national advisory council chairs on their priorities
 
-- **Source:** PharmaTimes
-- **Date:** 2026-12-16
-- **URL:** https://pharmatimes.com/news/mhra-grants-pim-status-to-felzartamab/
-- **Score:** 3 (LOW)
-- **Topics:** Safety / near miss / patient safety (3pt)
+- **Source:** Pharmaceutical Journal
+- **Date:** Recent
+- **URL:** https://pharmaceutical-journal.com/article/opinion/were-in-our-early-days-the-royal-college-of-pharmacys-first-national-advisory-council-chairs-on-their-priorities
+- **Score:** 1 (LOW)
+- **Topics:** General pharmacy news (1pt)
 
-> Biogen gains early access milestone
+**Why it's relevant:** Look for a human angle -- what does this mean for the pharmacist behind the counter? Titan's voice is empathetic and practical.
 
-**Why it's relevant:** Connect this to Titan's clinical checks and safety features. Frame it as: 'Manual processes cause errors. Digital-first pharmacies catch them before they reach the patient.'
-
-**Suggested format:** Quote card overlay or short-form video (pharmacist perspective)
+**Suggested format:** Single image or meme if there is an angle
 
 ---
 
@@ -122,8 +120,6 @@ If not, that's your starting point.
 | 4 | MEDIUM | Pharmaceutical Journal | [Pharmacy regulator among health bodies committing to joint guidance on AI regula...](https://pharmaceutical-journal.com/article/news/pharmacy-regulator-among-health-bodies-committing-to-joint-guidance-on-ai-regulations) |
 | 3 | LOW | Pharmaceutical Journal | [Liberal Democrats pledge to “supercharge” Pharmacy First in England](https://pharmaceutical-journal.com/article/news/liberal-democrats-pledge-to-supercharge-pharmacy-first-in-england) |
 | 3 | LOW | Pharmaceutical Journal | [PJ view: Pharmacists must not be trapped by the promise of AI efficiencies](https://pharmaceutical-journal.com/article/opinion/pj-view-pharmacists-must-not-be-trapped-by-the-promise-of-ai-efficiencies) |
-| 3 | LOW | PharmaTimes | [MHRA grants PIM status to Felzartamab](https://pharmatimes.com/news/mhra-grants-pim-status-to-felzartamab/) |
-| 3 | LOW | PharmaTimes | [Asthma approval expands Trimbow options](https://pharmatimes.com/news/asthma-approval-expands-trimbow-options/) |
 | 1 | LOW | Pharmaceutical Journal | [‘We’re in our early days’: the Royal College of Pharmacy’s first national adviso...](https://pharmaceutical-journal.com/article/opinion/were-in-our-early-days-the-royal-college-of-pharmacys-first-national-advisory-council-chairs-on-their-priorities) |
 | 1 | LOW | Pharmaceutical Journal | [Can simulation help foundation trainee pharmacists prepare for prescribing?](https://pharmaceutical-journal.com/article/opinion/can-simulation-help-foundation-trainee-pharmacists-prepare-for-prescribing) |
 | 1 | LOW | Pharmaceutical Journal | [Pharmacy must protect its scientific identity](https://pharmaceutical-journal.com/article/opinion/pharmacy-must-protect-its-scientific-identity) |
@@ -140,10 +136,6 @@ If not, that's your starting point.
 | 0 | LOW | Pharmaceutical Journal | [Next frontier: crystallising the future of medicines](https://pharmaceutical-journal.com/article/feature/next-frontier-crystallising-the-future-of-medicines) |
 | 0 | LOW | Pharmaceutical Journal | [Push for progress: what the rare diseases framework extension means for patients...](https://pharmaceutical-journal.com/article/opinion/push-for-progress-what-the-rare-diseases-framework-extension-means-for-patients-and-the-future-of-uk-innovation) |
 | 0 | LOW | Pharmaceutical Journal | [How we led a quality driven diabetes switching programme for generic dapaglifloz...](https://pharmaceutical-journal.com/article/opinion/how-we-led-a-quality-driven-diabetes-switching-programme-for-generic-dapagliflozin) |
-| 0 | LOW | PharmaTimes | [CHMP backs Moderna flu vaccine approval](https://pharmatimes.com/news/chmp-backs-moderna-flu-vaccine-approval/) |
-| 0 | LOW | PharmaTimes | [Sanofi focuses on growth strategy overhaul](https://pharmatimes.com/news/sanofi-focuses-on-growth-strategy-overhaul/) |
-| 0 | LOW | PharmaTimes | [Don’t miss out](https://pharmatimes.com/news/dont-miss-out/) |
-| 0 | LOW | PharmaTimes | [Michael Laferrera](https://pharmatimes.com/appointments/michael-laferrera/) |
 
 ---
 
